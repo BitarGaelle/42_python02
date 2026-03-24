@@ -1,31 +1,19 @@
-#!/usr/bin/env python3
-def check_temperature(temp_str: str):
+def input_temperature(temp_str: str) -> str:
     try:
         temp_int = int(temp_str)
-        if temp_int < 0:
-            print(f"Error: {temp_int}°C is too cold for plants \
-(min 0°C)\n")
-        elif temp_int > 40:
-            print(f"Error: {temp_int}°C is too hot for plants \
-(min 40°C)\n")
-        else:
-            print(f"Temperature {temp_int}°C is perfect for plants!\n")
-    except ValueError:
-        print(f"Error: '{temp_str}' is not a valid number\n")
+        return f"Temperature is now {temp_int}°C"
+    except ValueError as v:
+        return f"Caught input_temperature error: {v}"
 
 
-def test_temperature_input():
+def test_temperature() -> None:
     print("=== Garden Temperature Checker ===\n")
-    temp_str = input("Testing Temperature:")
-    check_temperature(temp_str)
-    temp_str = input("Testing Temperature:")
-    check_temperature(temp_str)
-    temp_str = input("Testing Temperature:")
-    check_temperature(temp_str)
-    temp_str = input("Testing Temperature:")
-    check_temperature(temp_str)
-    print("All tests completed - program didn't crash!")
+    print("Input data is '25'")
+    print(input_temperature("25"))
+    print("\nInput data is 'abc'")
+    print(input_temperature("abc"))
+    print("\nAll tests completed - program didn't crash!")
 
 
 if __name__ == "__main__":
-    test_temperature_input()
+    test_temperature()

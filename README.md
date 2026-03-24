@@ -1,24 +1,31 @@
 _This project has been created as part of the 42 curriculum by gbitar_
 
 ## Overview
-This project demonstrates **Python OOP** and **error handling** through a garden simulation.
-It covers **custom exceptions, input validation, per-item and global errors, resource cleanup, and error recovery**.
+This project focuses on building **resilient data pipelines for smart agriculture** using Python.
+
+It demonstrates how to handle **sensor data validation, error handling, and fault tolerance** in a garden monitoring system.  
+Key concepts include **exception handling, custom errors, data validation, and resource cleanup**.
+
+## Objectives
+- Validate and process agricultural sensor data
+- Handle different types of runtime errors safely
+- Design robust systems that do not crash
+- Implement custom exceptions for domain-specific problems
+- Ensure proper cleanup using `finally`
 
 ## Exercises Summary
-**Exercise 0: Agricultural Data Validation Pipeline**
-Validate sensor temperature readings. Catch invalid strings or extreme values.
 
-**Exercise 1: Different Types of Problems**
-Demonstrate Python’s built-in errors (ValueError, ZeroDivisionError, etc.) and show how to catch them.
+**Exercise 0: Agricultural Data Validation**  
+Convert temperature input from string to integer. Handle invalid inputs and ensure the program does not crash.
 
-**Exercise 2: Making Your Own Error Types**
-Create custom exceptions (GardenError, PlantError, WaterError) and catch them specifically or together.
+**Exercise 1: Agricultural Data Validation Pipeline**  
+Extend validation by checking temperature ranges (0°C to 40°C). Raise exceptions for extreme values and handle them in tests.
 
-**Exercise 3: Finally Block – Always Clean Up**
-Water plants and use a finally block to ensure cleanup even when errors occur.
+**Exercise 2: Different Types of Problems**  
+Demonstrate various built-in Python exceptions (ValueError, ZeroDivisionError, FileNotFoundError, TypeError) and how to catch them individually and together.
 
-**Exercise 4: Raising Your Own Errors**
-Check plant health and raise errors for invalid name, water, or sunlight values.
+**Exercise 3: Making Your Own Error Types**  
+Create custom exceptions (GardenError, PlantError, WaterError) using inheritance. Raise and catch them appropriately.
 
-**Exercise 5: Garden Management System**
-Integrate everything: add plants, water them, check health, handle errors, and demonstrate recovery with custom exceptions and finally.
+**Exercise 4: Finally Block – Always Clean Up**  
+Simulate a watering system using try/except/finally. Ensure cleanup always happens, even when errors occur.

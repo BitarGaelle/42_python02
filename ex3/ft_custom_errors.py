@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 class GardenError(Exception):
     def __init__(self, message="There's a garden error"):
         super().__init__(message)
@@ -16,21 +15,25 @@ class WaterError(GardenError):
 
 def ft_custom_errors():
     print("=== Custom Garden Errors Demo ===\n")
+
     print("Testing PlantError...")
     try:
         raise PlantError("The tomato plant is wilting!")
     except PlantError as p:
         print(f"Caught PlantError: {p}\n")
+
     print("Testing WaterError...")
     try:
         raise WaterError("Not enough water in the tank!")
     except WaterError as w:
         print(f"Caught WaterError: {w}\n")
+
     print("Testing catching all garden errors...")
     try:
         raise PlantError("The tomato plant is wilting!")
     except GardenError as g:
         print(f"Caught a garden error: {g}")
+
     try:
         raise WaterError("Not enough water in the tank!")
     except GardenError as g:
