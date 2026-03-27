@@ -5,10 +5,10 @@ def input_temperature(temp_str: str) -> str:
             return f"Temperature is now {temp_int}°C"
         elif temp_int > 40:
             raise Exception(f"{temp_int}°C is too hot for plants \
- (max 40°C)")
+(max 40°C)")
         elif temp_int < 0:
             raise Exception(f"{temp_int}°C is too cold for plants \
- (min 0°C)")
+(min 0°C)")
     except Exception as v:
         return f"Caught input_temperature error: {v}"
 

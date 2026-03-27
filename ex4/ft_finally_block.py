@@ -12,13 +12,13 @@ def water_plant(plant_name: str) -> None:
     try:
         if plant_name != plant_name.capitalize():
             raise PlantError(f"Invalid plant name to water: '{plant_name}'")
-        print(f"Watering {plant_name} [OK]")
+        print(f"Watering {plant_name}: [OK]")
     except PlantError as w:
         print(f"Caught PlantError: {w}")
         print(".. ending tests and returning to main")
 
 
-def test_watering_system():
+def test_watering_system() -> None:
     print("=== Garden Watering System ===\n")
     print("Testing valid plants...")
     print("Opening watering system")

@@ -34,7 +34,7 @@ def garden_operations(operation_number: int) -> None:
             print("Operation completed successfully\n")
 
 
-def test_error_types():
+def test_error_types() -> None:
     print("=== Garden Error Types Demo ===")
     print("Testing operation 0...")
     garden_operations(0)

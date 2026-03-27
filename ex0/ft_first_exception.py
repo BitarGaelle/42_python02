@@ -7,7 +7,7 @@ def input_temperature(temp_str: str) -> str:
 
 
 def test_temperature() -> None:
-    print("=== Garden Temperature Checker ===\n")
+    print("=== Garden Temperature ===\n")
     print("Input data is '25'")
     print(input_temperature("25"))
     print("\nInput data is 'abc'")

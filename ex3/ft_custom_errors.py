@@ -13,7 +13,7 @@ class WaterError(GardenError):
         super().__init__(message)
 
 
-def ft_custom_errors():
+def ft_custom_errors() -> None:
     print("=== Custom Garden Errors Demo ===\n")
 
     print("Testing PlantError...")
