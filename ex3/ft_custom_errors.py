@@ -1,15 +1,15 @@
 class GardenError(Exception):
-    def __init__(self, message="There's a garden error"):
+    def __init__(self, message: str = "There's a garden error") -> None:
         super().__init__(message)
 
 
 class PlantError(GardenError):
-    def __init__(self, message):
+    def __init__(self, message: str = "There's a plant error") -> None:
         super().__init__(message)
 
 
 class WaterError(GardenError):
-    def __init__(self, message):
+    def __init__(self, message: str = "There's a water error") -> None:
         super().__init__(message)
 
 
